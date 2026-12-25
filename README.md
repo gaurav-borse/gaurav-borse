@@ -13,19 +13,19 @@
 
 <picture><img src="assets/divider.svg" alt="" width="100%" /></picture>
 
-<picture><img src="assets/about.svg" alt="About Gaurav Borse" width="100%" /></picture>
+<picture><img src="assets/about-v3.svg" alt="About Gaurav Borse" width="100%" /></picture>
 
 <picture><img src="assets/divider.svg" alt="" width="100%" /></picture>
 
-<picture><img src="assets/stack-v2.svg" alt="Tech stack" width="100%" /></picture>
+<picture><img src="assets/stack-v3.svg" alt="Tech stack" width="100%" /></picture>
 
 <picture><img src="assets/divider.svg" alt="" width="100%" /></picture>
 
-<picture><img src="assets/projects-v2.svg" alt="Featured projects" width="100%" /></picture>
+<picture><img src="assets/projects-v3.svg" alt="Featured projects" width="100%" /></picture>
 
 <picture><img src="assets/divider.svg" alt="" width="100%" /></picture>
 
-<picture><img src="assets/stats.svg" alt="GitHub activity" width="100%" /></picture>
+<picture><img src="assets/stats-v3.svg" alt="GitHub stats" width="100%" /></picture>
 
 <table>
   <tr>

@@ -30,6 +30,12 @@
 <img src="https://img.shields.io/badge/Full_Stack-MERN-0d1117?style=for-the-badge&logoColor=a78bfa" alt="Full stack, MERN" />
 <img src="https://img.shields.io/badge/Based_in-Pune%2C_India-0d1117?style=for-the-badge&logoColor=a3e635" alt="Based in Pune, India" />
 
+<p>
+<img src="https://img.shields.io/badge/Achievement-Pair_Extraordinaire-0d1117?style=flat-square&logo=github&logoColor=a3e635" alt="GitHub achievement: Pair Extraordinaire" />
+<img src="https://img.shields.io/badge/Achievement-Pull_Shark_x2-0d1117?style=flat-square&logo=github&logoColor=2dd4bf" alt="GitHub achievement: Pull Shark x2" />
+<img src="https://img.shields.io/badge/Achievement-Arctic_Code_Vault_Contributor-0d1117?style=flat-square&logo=github&logoColor=a78bfa" alt="GitHub achievement: Arctic Code Vault Contributor" />
+</p>
+
 <img src="assets/focus.svg" alt="Current focus" width="100%" />
 
 <img src="assets/divider.svg" alt="Animated divider" width="100%" />
@@ -114,12 +120,12 @@ MERN is my stack of choice, with Python and FastAPI when the job calls for it.
 
 <table align="center">
   <tr>
-    <td width="50%" align="center"><img src="https://github-readme-stats.vercel.app/api?username=gaurav-borse&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a3e635&icon_color=2dd4bf&text_color=c9d1d9" alt="GitHub stats" width="100%" /></td>
+    <td width="50%" align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=gaurav-borse&theme=tokyonight" alt="GitHub stats" width="100%" /></td>
     <td width="50%" align="center"><img src="https://streak-stats.demolab.com/?user=gaurav-borse&theme=tokyonight&hide_border=true&background=0d1117&ring=a3e635&fire=2dd4bf&currStreakLabel=a3e635" alt="GitHub streak" width="100%" /></td>
   </tr>
   <tr>
-    <td width="50%" align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gaurav-borse&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a3e635&text_color=c9d1d9" alt="Top languages" width="100%" /></td>
-    <td width="50%" align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=gaurav-borse&bg_color=0d1117&color=a3e635&line=2dd4bf&point=a78bfa&area=true&hide_border=true" alt="Contribution activity" width="100%" /></td>
+    <td width="50%" align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=gaurav-borse&theme=tokyonight" alt="Repos per language" width="100%" /></td>
+    <td width="50%" align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=gaurav-borse&theme=tokyonight" alt="Profile details" width="100%" /></td>
   </tr>
 </table>
 

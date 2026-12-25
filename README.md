@@ -29,12 +29,12 @@
 
 <table>
   <tr>
-    <td width="50%" valign="top"><picture><img width="100%" height="195" src="https://github-readme-stats-sigma-five.vercel.app/api?username=gaurav-borse&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=2DD4BF&text_color=C9D1D9&icon_color=A3E635" alt="GitHub stats" /></picture></td>
-    <td width="50%" valign="top"><picture><img width="100%" height="195" src="https://streak-stats.demolab.com/?user=gaurav-borse&theme=tokyonight&hide_border=true&background=0D1117&ring=2DD4BF&fire=A3E635&currStreakLabel=2DD4BF" alt="GitHub streak" /></picture></td>
+    <td width="50%" align="center" valign="middle"><picture><img width="67%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=gaurav-borse&theme=tokyonight" alt="GitHub stats" /></picture></td>
+    <td width="50%" align="center" valign="middle"><picture><img width="100%" src="https://streak-stats.demolab.com/?user=gaurav-borse&theme=tokyonight&hide_border=true&background=0D1117&ring=2DD4BF&fire=A3E635&currStreakLabel=2DD4BF" alt="GitHub streak" /></picture></td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><picture><img width="100%" height="195" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=gaurav-borse&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=2DD4BF&text_color=C9D1D9" alt="Top languages" /></picture></td>
-    <td width="50%" valign="top"><picture><img width="100%" height="195" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=gaurav-borse&theme=tokyonight&utcOffset=5.5" alt="Productive time" /></picture></td>
+    <td width="50%" align="center" valign="middle"><picture><img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=gaurav-borse&theme=tokyonight" alt="Repos per language" /></picture></td>
+    <td width="50%" align="center" valign="middle"><picture><img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=gaurav-borse&theme=tokyonight&utcOffset=5.5" alt="Productive time" /></picture></td>
   </tr>
 </table>
 

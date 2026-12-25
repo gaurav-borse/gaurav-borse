@@ -6,7 +6,7 @@
 
 <p>
   <a href="https://github.com/gaurav-borse?tab=followers"><img src="https://img.shields.io/github/followers/gaurav-borse?label=Follow&style=for-the-badge&color=0F766E&labelColor=0F172A" alt="Follow on GitHub" /></a>
-  <a href="https://www.linkedin.com/in/gaurav-borse-31b25a25b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0F172A" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/gaurav-borse"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0F172A" alt="LinkedIn" /></a>
   <a href="https://gauravborse.com"><img src="https://img.shields.io/badge/Portfolio-gauravborse.com-A3E635?style=for-the-badge&logo=vercel&logoColor=black&labelColor=0F172A" alt="Portfolio" /></a>
   <a href="https://gauravborse.com"><img src="https://img.shields.io/badge/Open%20to%20Collaborate-Yes-2DD4BF?style=for-the-badge&labelColor=0F172A" alt="Open to collaborate" /></a>
 </p>
@@ -65,7 +65,7 @@
 
 <p>
   <a href="https://gauravborse.com"><img src="https://img.shields.io/badge/Visit%20Portfolio-gauravborse.com-A3E635?style=for-the-badge&logo=vercel&logoColor=black&labelColor=0F172A" alt="Visit portfolio at gauravborse.com" /></a>
-  <a href="https://www.linkedin.com/in/gaurav-borse-31b25a25b/"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-Gaurav%20Borse-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0F172A" alt="Connect on LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/gaurav-borse"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-Gaurav%20Borse-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0F172A" alt="Connect on LinkedIn" /></a>
 </p>
 
 </div>

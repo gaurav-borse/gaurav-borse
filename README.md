@@ -1,6 +1,6 @@
 <div align="center">
 
-<picture><img src="assets/hero-v3.svg" alt="Gaurav Borse, Software Engineer I and AI Engineer at Deloitte USI" width="100%" /></picture>
+<picture><img src="assets/hero-v4.svg" alt="Gaurav Borse, Software Engineer I and AI Engineer at Deloitte USI" width="100%" /></picture>
 
 <picture><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=2400&pause=900&color=A3E635&background=050816&center=true&vCenter=true&width=820&height=42&lines=%24+whoami;Software+Engineer+I+and+AI+Engineer;Full+stack+%2B+Generative+AI;gauravborse.com" alt="Terminal typing animation" /></picture>
 
@@ -42,12 +42,8 @@
 
 <table>
   <tr>
-    <td width="50%" align="center" valign="middle"><picture><img width="67%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=gaurav-borse&theme=tokyonight" alt="GitHub stats" /></picture></td>
-    <td width="50%" align="center" valign="middle"><picture><img width="100%" src="https://streak-stats.demolab.com/?user=gaurav-borse&theme=tokyonight&hide_border=true&background=0D1117&ring=2DD4BF&fire=A3E635&currStreakLabel=2DD4BF" alt="GitHub streak" /></picture></td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="middle"><picture><img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=gaurav-borse&theme=tokyonight" alt="Repos per language" /></picture></td>
-    <td width="50%" align="center" valign="middle"><picture><img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=gaurav-borse&theme=tokyonight&utcOffset=5.5" alt="Productive time" /></picture></td>
+    <td width="50%" valign="top"><picture><img width="100%" src="assets/stats-overview-v1.svg" alt="GitHub overview: 441 total contributions, 251 commits, 26 pull requests, 7 total stars, 41 public repositories, 15 contributed to" /></picture></td>
+    <td width="50%" valign="top"><picture><img width="100%" src="assets/stats-streak-v1.svg" alt="Current streak 1 day, longest streak 5 days, 110 contributions in the last year, top languages" /></picture></td>
   </tr>
 </table>
 

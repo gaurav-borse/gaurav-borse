@@ -21,7 +21,20 @@
 
 <picture><img src="assets/divider.svg" alt="" width="100%" /></picture>
 
-<picture><img src="assets/projects-v3.svg" alt="Featured projects" width="100%" /></picture>
+<picture><img src="assets/projects-v4.svg" alt="Featured projects" width="100%" /></picture>
+
+<table>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/gaurav-borse/python-voice-assistant"><img src="assets/project-python-voice-assistant.svg" alt="Python Voice Assistant. Click to open repository." width="100%" /></a></td>
+    <td width="33%" valign="top"><a href="https://github.com/gaurav-borse/satvik-fresh-website"><img src="assets/project-satvik-fresh-website.svg" alt="Satvik Fresh Website. Click to open repository." width="100%" /></a></td>
+    <td width="33%" valign="top"><a href="https://github.com/gaurav-borse/anomaly-detection"><img src="assets/project-anomaly-detection.svg" alt="Anomaly Detection. Click to open repository." width="100%" /></a></td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><a href="https://github.com/gaurav-borse/level9-gaming-lounge"><img src="assets/project-level9-gaming-lounge.svg" alt="Level9 Gaming Lounge. Click to open repository." width="100%" /></a></td>
+    <td width="33%" valign="top"><a href="https://github.com/gaurav-borse/portfolio-next"><img src="assets/project-portfolio-next.svg" alt="Portfolio Next. Click to open repository." width="100%" /></a></td>
+    <td width="33%" valign="top"><a href="https://github.com/gaurav-borse/re-chord-event-portfolio"><img src="assets/project-re-chord-event-portfolio.svg" alt="RE-Chord Event Portfolio. Click to open repository." width="100%" /></a></td>
+  </tr>
+</table>
 
 <picture><img src="assets/divider.svg" alt="" width="100%" /></picture>
 
@@ -48,8 +61,11 @@
 
 <picture><img src="assets/divider.svg" alt="" width="100%" /></picture>
 
-<sub>Thanks for stopping by. Let us build something useful.</sub>
+<picture><img src="assets/footer-v3.svg" alt="Thanks for stopping by. Visit the portfolio or connect on LinkedIn." width="100%" /></picture>
 
-<picture><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0F766E,100:A3E635&height=90&section=footer" alt="" width="100%" /></picture>
+<p>
+  <a href="https://gauravborse.com"><img src="https://img.shields.io/badge/Visit%20Portfolio-gauravborse.com-A3E635?style=for-the-badge&logo=vercel&logoColor=black&labelColor=0F172A" alt="Visit portfolio at gauravborse.com" /></a>
+  <a href="https://www.linkedin.com/in/gaurav-borse-31b25a25b/"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-Gaurav%20Borse-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0F172A" alt="Connect on LinkedIn" /></a>
+</p>
 
 </div>

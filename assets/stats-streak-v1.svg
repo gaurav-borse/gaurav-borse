@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="380" viewBox="0 0 580 380" role="img" aria-label="Current streak 1 day, longest streak 5 days, 110 contributions in the last year. Top languages: JavaScript, HTML, Jupyter Notebook, CSS, Python, TypeScript">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#050816"/><stop offset=".55" stop-color="#071426"/><stop offset="1" stop-color="#0a1020"/></linearGradient>
+<linearGradient id="accent" x1="0" x2="1"><stop offset="0" stop-color="#2dd4bf"/><stop offset=".55" stop-color="#a3e635"/><stop offset="1" stop-color="#c4b5fd"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#94a3b8" stroke-opacity=".07"/></pattern>
+<clipPath id="clip"><rect width="580" height="380" rx="20"/></clipPath>
+<style>.sans{font-family:Inter,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}.serif{font-family:Georgia,'Playfair Display','Times New Roman',serif}.mono{font-family:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace}.fade{animation:fade 1s ease both}.d1{animation-delay:.15s}.d2{animation-delay:.3s}@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}.pulse{animation:pulse 2.2s ease-in-out infinite}@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}.ring{transform-origin:120px 215px;animation:spin 14s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}.dash{stroke-dasharray:6 8}</style></defs>
+<g clip-path="url(#clip)"><rect width="580" height="380" fill="url(#bg)"/><rect width="580" height="380" fill="url(#grid)"/><ellipse cx="560" cy="0" rx="200" ry="100" fill="#4c1d95" opacity=".18"/>
+<rect x="1" y="1" width="578" height="378" rx="19" fill="none" stroke="#1e3a4c"/>
+<text class="mono" x="36" y="48" font-size="13" letter-spacing="4" fill="#a3e635">STREAK AND LANGUAGES</text>
+<text class="sans" x="36" y="92" font-size="34" font-weight="800" fill="#f8fafc">Keep the <tspan class="serif" font-style="italic" font-weight="600" fill="url(#accent)">momentum</tspan></text>
+<line x1="36" y1="110" x2="544" y2="110" stroke="#1e293b"/><line x1="36" y1="110" x2="190" y2="110" stroke="url(#accent)" stroke-width="2"/><circle class="pulse" cx="36" cy="110" r="4" fill="#a3e635"/>
+<g class="fade d1"><g class="ring"><circle class="dash" cx="120" cy="215" r="72" fill="none" stroke="#2dd4bf" stroke-opacity=".6" stroke-width="2"/><circle cx="120" cy="143" r="7" fill="#a3e635"/></g>
+<circle cx="120" cy="215" r="54" fill="#071426" stroke="url(#accent)" stroke-width="2"/>
+<text class="sans" x="120" y="228" text-anchor="middle" font-size="48" font-weight="800" fill="#f8fafc">1</text>
+<text class="mono" x="120" y="252" text-anchor="middle" font-size="11" letter-spacing="1" fill="#94a3b8">DAY STREAK</text>
+<text class="mono" x="36" y="322" font-size="12" letter-spacing="1" fill="#64748b">CURRENT STREAK</text></g>
+<g class="fade d2"><text class="sans" x="240" y="168" font-size="36" font-weight="800" fill="#f8fafc">5 <tspan font-size="18" fill="#94a3b8">days</tspan></text><text class="mono" x="240" y="192" font-size="12" letter-spacing="1" fill="#94a3b8">LONGEST STREAK</text>
+<text class="sans" x="400" y="168" font-size="36" font-weight="800" fill="#f8fafc">110</text><text class="mono" x="400" y="192" font-size="12" letter-spacing="1" fill="#94a3b8">LAST YEAR</text>
+<line x1="240" y1="216" x2="544" y2="216" stroke="#1e293b"/>
+<text class="mono" x="240" y="244" font-size="12" letter-spacing="2" fill="#2dd4bf">TOP LANGUAGES</text>
+<g class="sans" font-size="18" font-weight="600" fill="#f1f5f9">
+<circle cx="248" cy="268" r="5" fill="#facc15"/><text x="264" y="274">JavaScript</text>
+<circle cx="398" cy="268" r="5" fill="#f87171"/><text x="414" y="274">HTML</text>
+<circle cx="248" cy="300" r="5" fill="#fb923c"/><text x="264" y="306">Jupyter Notebook</text>
+<circle cx="248" cy="332" r="5" fill="#a3e635"/><text x="264" y="338">CSS</text>
+<circle cx="338" cy="332" r="5" fill="#2dd4bf"/><text x="354" y="338">Python</text>
+<circle cx="448" cy="332" r="5" fill="#c4b5fd"/><text x="464" y="338">TypeScript</text></g></g>
+<text class="mono" x="36" y="362" font-size="11" letter-spacing="1" fill="#64748b">SNAPSHOT · 26 DEC 2026</text>
+</g></svg>

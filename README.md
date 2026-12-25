@@ -85,7 +85,7 @@
   </tr>
   <tr>
     <td width="50%" align="center"><picture><source srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=gaurav-borse&theme=tokyonight" /><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=gaurav-borse&theme=tokyonight" alt="Repos per language" width="100%" /></picture></td>
-    <td width="50%" align="center"><picture><source srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=gaurav-borse&theme=tokyonight" /><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=gaurav-borse&theme=tokyonight" alt="Profile details" width="100%" /></picture></td>
+    <td width="50%" align="center"><picture><source srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=gaurav-borse&theme=tokyonight&utcOffset=5.5" /><img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=gaurav-borse&theme=tokyonight&utcOffset=5.5" alt="Productive time" width="100%" /></picture></td>
   </tr>
 </table>
 

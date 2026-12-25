@@ -28,12 +28,15 @@
 
 <table align="center">
   <tr>
-    <td align="center"><b>Languages</b><br/><br/><picture><source srcset="https://skillicons.dev/icons?i=python,java,ts,js&theme=dark" /><img src="https://skillicons.dev/icons?i=python,java,ts,js&theme=dark" alt="Python, Java, TypeScript, JavaScript" /></picture></td>
-    <td align="center"><b>Frontend</b><br/><br/><picture><source srcset="https://skillicons.dev/icons?i=react,html,css,tailwind&theme=dark" /><img src="https://skillicons.dev/icons?i=react,html,css,tailwind&theme=dark" alt="React, HTML, CSS, Tailwind CSS" /></picture></td>
+    <td align="center" width="50%"><b>Languages</b><br/><br/><picture><source srcset="https://skillicons.dev/icons?i=python%2Cjava%2Cjs%2Cts%2Chtml%2Ccss&theme=dark&perline=3" /><img src="https://skillicons.dev/icons?i=python%2Cjava%2Cjs%2Cts%2Chtml%2Ccss&theme=dark&perline=3" alt="Python, Java, JavaScript, TypeScript, HTML, CSS" /></picture><br/><sub>Python · Java · JavaScript<br/>TypeScript · HTML · CSS</sub></td>
+    <td align="center" width="50%"><b>Frontend</b><br/><br/><picture><source srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Ctailwind&theme=dark&perline=3" /><img src="https://skillicons.dev/icons?i=react%2Cnextjs%2Ctailwind&theme=dark&perline=3" alt="React, Next.js, Tailwind CSS" /></picture><br/><sub>React · Next.js · Tailwind CSS</sub></td>
   </tr>
   <tr>
-    <td align="center"><b>Backend and Data</b><br/><br/><picture><source srcset="https://skillicons.dev/icons?i=nodejs,fastapi,express,mongodb&theme=dark" /><img src="https://skillicons.dev/icons?i=nodejs,fastapi,express,mongodb&theme=dark" alt="Node.js, FastAPI, Express, MongoDB" /></picture></td>
-    <td align="center"><b>Tools</b><br/><br/><picture><source srcset="https://skillicons.dev/icons?i=git,github,docker,vscode,postman&theme=dark" /><img src="https://skillicons.dev/icons?i=git,github,docker,vscode,postman&theme=dark" alt="Git, GitHub, Docker, VS Code, Postman" /></picture></td>
+    <td align="center" width="50%"><b>Backend</b><br/><br/><picture><source srcset="https://skillicons.dev/icons?i=nodejs%2Cexpress%2Cfastapi&theme=dark&perline=3" /><img src="https://skillicons.dev/icons?i=nodejs%2Cexpress%2Cfastapi&theme=dark&perline=3" alt="Node.js, Express, FastAPI" /></picture><br/><sub>Node.js · Express · FastAPI · REST APIs</sub></td>
+    <td align="center" width="50%"><b>Database</b><br/><br/><picture><source srcset="https://skillicons.dev/icons?i=mongodb%2Cmysql%2Csqlite&theme=dark&perline=3" /><img src="https://skillicons.dev/icons?i=mongodb%2Cmysql%2Csqlite&theme=dark&perline=3" alt="MongoDB, MySQL, SQLite" /></picture><br/><sub>MongoDB · MySQL · SQLite</sub></td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2"><b>Tools</b><br/><br/><picture><source srcset="https://skillicons.dev/icons?i=git%2Cgithub%2Cdocker%2Cvscode&theme=dark&perline=4" /><img src="https://skillicons.dev/icons?i=git%2Cgithub%2Cdocker%2Cvscode&theme=dark&perline=4" alt="Git, GitHub, Docker, VS Code" /></picture><br/><sub>Git · GitHub · Docker · VS Code</sub></td>
   </tr>
 </table>
 

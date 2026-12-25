@@ -7,37 +7,29 @@
 <p>
   <a href="https://www.gauravborse.com"><img src="https://img.shields.io/badge/Portfolio-gauravborse.com-0d1117?style=for-the-badge&logo=googlechrome&logoColor=a3e635" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/gaurav-borse/"><img src="https://img.shields.io/badge/LinkedIn-gaurav--borse-0d1117?style=for-the-badge&logo=linkedin&logoColor=2dd4bf" alt="LinkedIn" /></a>
-  <picture><source srcset="https://komarev.com/ghpvc/?username=gaurav-borse&color=a3e635&style=flat-square&label=Profile+views" /><img src="https://komarev.com/ghpvc/?username=gaurav-borse&color=a3e635&style=flat-square&label=Profile+views" alt="Profile views" /></picture>
 </p>
-
-<picture><source srcset="assets/divider.svg" /><img src="assets/divider.svg" alt="" width="100%" /></picture>
 
 </div>
 
-<picture><source srcset="assets/about.svg" /><img src="assets/about.svg" alt="About" width="100%" /></picture>
+<picture><source srcset="assets/about.svg?v=2" /><img src="assets/about.svg?v=2" alt="About" width="100%" /></picture>
 
 <br/>
 
-<picture><source srcset="assets/stack.svg?v=2" /><img src="assets/stack.svg?v=2" alt="Tech stack" width="100%" /></picture>
+<picture><source srcset="assets/stack-v2.svg" /><img src="assets/stack-v2.svg" alt="Tech stack" width="100%" /></picture>
 
 <br/>
 
-<picture><source srcset="assets/projects.svg?v=2" /><img src="assets/projects.svg?v=2" alt="Featured projects" width="100%" /></picture>
+<picture><source srcset="assets/projects-v2.svg" /><img src="assets/projects-v2.svg" alt="Featured projects" width="100%" /></picture>
 
-<table align="center">
-  <tr>
-    <td width="50%"><a href="https://github.com/gaurav-borse/level9-gaming-lounge"><img src="assets/project-level9.svg" alt="Level 9 Gaming Lounge" width="100%" /></a></td>
-    <td width="50%"><a href="https://github.com/gaurav-borse/portfolio-next"><img src="assets/project-portfolio.svg" alt="Personal Portfolio" width="100%" /></a></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://github.com/gaurav-borse/anomaly-detection"><img src="assets/project-anomaly.svg" alt="Anomaly Detection" width="100%" /></a></td>
-    <td width="50%"><a href="https://github.com/gaurav-borse/python-voice-assistant"><img src="assets/project-assistant.svg" alt="Voice Assistant" width="100%" /></a></td>
-  </tr>
-</table>
+<div align="center">
+
+[Level 9 Gaming Lounge](https://github.com/gaurav-borse/level9-gaming-lounge) · [Personal Portfolio](https://github.com/gaurav-borse/portfolio-next) · [Anomaly Detection](https://github.com/gaurav-borse/anomaly-detection) · [Voice Assistant](https://github.com/gaurav-borse/python-voice-assistant)
+
+</div>
 
 <br/>
 
-<picture><source srcset="assets/stats.svg?v=2" /><img src="assets/stats.svg?v=2" alt="GitHub stats" width="100%" /></picture>
+<picture><source srcset="assets/stats.svg?v=3" /><img src="assets/stats.svg?v=3" alt="GitHub stats" width="100%" /></picture>
 
 <table align="center">
   <tr>
@@ -58,8 +50,8 @@
   <img alt="Contribution snake" src="https://raw.githubusercontent.com/gaurav-borse/gaurav-borse/output/github-contribution-grid-snake-dark.svg" width="100%" />
 </picture>
 
-<picture><source srcset="assets/divider.svg" /><img src="assets/divider.svg" alt="" width="100%" /></picture>
+Open to collaborating on practical full stack and AI products.
 
-> Build tools people actually use.
+[Portfolio](https://www.gauravborse.com) · [LinkedIn](https://www.linkedin.com/in/gaurav-borse/)
 
 </div>
